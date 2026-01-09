@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Currently working on backend, data engineering, and full-stack projects<br>🤝 Looking to collaborate on software and data-driven projects<br>🌱 Currently learning data engineering, SQL, cloud basics, and DSA<br>💬 Ask me about Java, databases, backend development<br>⚡ Fun fact Computer Engineering graduate (June 2025) who mixes business thinking with tech ☕
+🚀 Currently working on backend, data engineering, and full-stack projects<br>🤝 Looking to collaborate on software and data-driven projects<br>🌱 Currently learning data engineering, SQL, cloud basics, and DSA<br>💬 Ask me about Java, databases, backend development<br>⚡ Computer Engineering graduate (June 2025) who mixes business thinking with tech ☕
 
 
 ## 🌐 Socials:
