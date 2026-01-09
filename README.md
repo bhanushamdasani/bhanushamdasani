@@ -1,82 +1,88 @@
-<div align="center">
+<div style="max-width:900px;margin:auto;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Ubuntu,sans-serif;">
 
-# Hi there, I'm Bhanu Shamdasani 👋
+<!-- Header -->
+<h1 style="text-align:center;letter-spacing:0.5px;">
+  Bhanu Shamdasani
+</h1>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3382F7&center=true&vCenter=true&width=500&lines=Computer+Engineering+Graduate+2025;Backend+%26+Data+Engineering;Business-Minded+Technologist;Creating+Auto+%26+Photo+Content" alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://linkedin.com/in/bhanushamdasani">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:bhanushamdasani1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://medium.com/@bhanushamdasani">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium">
-  </a>
-  <a href="https://instagram.com/bhanushamdasani">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
-  </a>
+<p style="text-align:center;font-size:15px;color:#6e7681;">
+  <strong>Computer Engineering Graduate (Honors in Data Science)</strong><br/>
+  <span style="font-style:italic;">Exploring Software & Data Engineering roles with a backend focus</span>
 </p>
 
-</div>
+<!-- Static Tech Divider -->
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&height=60&color=gradient"
+  width="100%"
+  alt="divider"
+/>
 
----
+<h3>👨‍💻 About Me</h3>
 
-### 👨‍💻 About Me
+<p style="line-height:1.6;color:#c9d1d9;">
+I am a Computer Engineering graduate with a strong foundation in 
+<strong>backend development, databases, and data-driven systems</strong>.
+</p>
 
-- 🚀 Currently focused on **Backend Development, Data Engineering, and Full-Stack Architecture**.
-- 🎓 **Computer Engineering Graduate** (June 2025) leveraging tech to solve business problems.
-- 🌱 Deepening knowledge in **SQL, Cloud Infrastructure, and DSA**.
-- 🤝 Open to collaboration on **Data-driven projects** and **Software Development**.
-- ⚡ **Fun Fact:** I bridge the gap between complex code and creative storytelling (Photography & Autos).
+<p style="line-height:1.6;color:#c9d1d9;">
+I primarily work with <strong>Java-based applications</strong>, 
+<strong>REST APIs</strong>, and <strong>SQL databases</strong>, and apply 
+data engineering and machine learning concepts to real-world problems.
+My focus is on writing <strong>clear, maintainable code</strong> and building
+systems that are correct, scalable, and easy to reason about.
+</p>
 
----
+<ul style="line-height:1.8;color:#c9d1d9;">
+  <li><strong>Focus:</strong> Backend systems & data engineering foundations</li>
+  <li><strong>Learning:</strong> Cloud fundamentals (AWS & GCP), Advanced SQL, DSA</li>
+  <li><strong>Strength:</strong> Engineering fundamentals with business-oriented thinking</li>
+</ul>
 
-### 🛠️ Technologies & Tools
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&height=40&color=gradient"
+  width="100%"
+  alt="divider"
+/>
 
-<div align="center">
+<h3>🧠 Technologies</h3>
 
-| **Languages** | **Data Science & AI** |
-|:---:|:---:|
-| ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) | ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,aws,gcp,firebase,git,github,html,css,js,tensorflow,pytorch&perline=6" />
+</p>
 
-| **Cloud & Backend** | **Design & Tools** |
-|:---:|:---:|
-| ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![LrC](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Ai](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=flat&logo=adobe%20illustrator&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=flat&logo=latex&logoColor=white) |
+<h3>🛠️ What I Build</h3>
 
-</div>
+<ul style="line-height:1.8;color:#c9d1d9;">
+  <li>Java backend applications with clean service-layer design</li>
+  <li>REST APIs integrated with relational databases</li>
+  <li>Data-driven projects applying ML concepts to real datasets</li>
+  <li>Small-to-medium systems focused on correctness and maintainability</li>
+</ul>
 
----
+<h3>📌 Featured Work</h3>
 
-### 📊 GitHub Analytics
+<ul style="line-height:1.8;color:#c9d1d9;">
+  <li><strong>Face-Swap Deepfake Detection</strong> — Python, TensorFlow, OpenCV</li>
+  <li><strong>Student Management System</strong> — Java, MySQL, Hibernate</li>
+  <li><strong>StepWise Fitness App</strong> — Java, Firebase</li>
+</ul>
 
-<div align="center">
+<h3>🤝 Let’s Connect</h3>
 
-<img src="https://github-readme-stats.vercel.app/api?username=bhanushamdasani&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" height="180" alt="stats graph" />
+<p style="line-height:1.8;">
+  <a href="https://www.linkedin.com/in/bhanushamdasani" style="color:#58a6ff;text-decoration:none;">LinkedIn</a> ·
+  <a href="mailto:bhanushamdasani1@gmail.com" style="color:#58a6ff;text-decoration:none;">Email</a> ·
+  <a href="https://medium.com/@bhanushamdasani" style="color:#58a6ff;text-decoration:none;">Medium</a>
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhanushamdasani&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="180" alt="languages graph" />
+<img
+  src="https://capsule-render.vercel.app/api?type=wave&height=70&section=footer&color=gradient"
+  width="100%"
+  alt="footer"
+/>
 
-<br/>
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=bhanushamdasani&theme=tokyonight&hide_border=false" alt="streak graph" />
-
-</div>
-
-### 🏆 Achievements
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bhanushamdasani&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4" alt="trophies" />
-</div>
-
-<div align="center">
-<br/>
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-<br/>
-
-<img src="https://visitcount.itsvg.in/api?id=bhanushamdasani&icon=0&color=12" alt="View Counter" />
+<p style="margin-top:20px;color:#8b949e;font-size:14px;">
+  Backend • Databases • APIs • Data Foundations
+</p>
 
 </div>
