@@ -1,88 +1,81 @@
-<div style="max-width:900px;margin:auto;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Ubuntu,sans-serif;">
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&section=header&text=Hi%20there,%20I'm%20Bhanu%20Shamdasani%20👋&fontSize=35&fontAlignY=35&desc=Backend%20Developer%20|%20Data%20Science%20Engineer%20|%20Cloud%20Enthusiast&descSize=20&descAlignY=60&animation=fadeIn" alt="Live Header" width="100%" />
 
-<!-- Header -->
-<h1 style="text-align:center;letter-spacing:0.5px;">
-  Bhanu Shamdasani
-</h1>
+  <p>
+    <em>Passionate about bridging the gap between <strong>Software Engineering</strong> and <strong>Data Science</strong>.</em>
+  </p>
+  <p>
+    <a href="mailto:bhanushamdasani1@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://www.linkedin.com/in/bhanushamdasani">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://medium.com/@bhanushamdasani">
+      <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+    </a>
+  </p>
+</div>
 
-<p style="text-align:center;font-size:15px;color:#6e7681;">
-  <strong>Computer Engineering Graduate (Honors in Data Science)</strong><br/>
-  <span style="font-style:italic;">Exploring Software & Data Engineering roles with a backend focus</span>
-</p>
+<br />
 
-<!-- Static Tech Divider -->
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&height=60&color=gradient"
-  width="100%"
-  alt="divider"
-/>
+## 🚀 About Me
 
-<h3>👨‍💻 About Me</h3>
+I specialize in building robust Java-based systems and deploying Machine Learning models to production. Currently, I am focused on mastering **Cloud Architecture (AWS)** and **Distributed Systems**.
 
-<p style="line-height:1.6;color:#c9d1d9;">
-I am a Computer Engineering graduate with a strong foundation in 
-<strong>backend development, databases, and data-driven systems</strong>.
-</p>
+* **🧱 Architecture:** I believe in writing modular, testable code that scales.
+* **📊 Data-Driven:** With Honors in Data Science, I approach software problems with an analytical mindset.
+* **🌱 Learning:** Actively mastering AWS core services, Serverless concepts, and CI/CD pipelines.
+* **💬 Open For:** Backend Engineering roles, Data Engineering opportunities, and Open Source collaboration.
 
-<p style="line-height:1.6;color:#c9d1d9;">
-I primarily work with <strong>Java-based applications</strong>, 
-<strong>REST APIs</strong>, and <strong>SQL databases</strong>, and apply 
-data engineering and machine learning concepts to real-world problems.
-My focus is on writing <strong>clear, maintainable code</strong> and building
-systems that are correct, scalable, and easy to reason about.
-</p>
+<br />
 
-<ul style="line-height:1.8;color:#c9d1d9;">
-  <li><strong>Focus:</strong> Backend systems & data engineering foundations</li>
-  <li><strong>Learning:</strong> Cloud fundamentals (AWS & GCP), Advanced SQL, DSA</li>
-  <li><strong>Strength:</strong> Engineering fundamentals with business-oriented thinking</li>
-</ul>
+## 💼 Technical Stack
 
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&height=40&color=gradient"
-  width="100%"
-  alt="divider"
-/>
+### 💻 Languages & Backend
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-<h3>🧠 Technologies</h3>
+### 🧠 Data Science & AI
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=black)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,mysql,aws,gcp,firebase,git,github,html,css,js,tensorflow,pytorch&perline=6" />
-</p>
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
 
-<h3>🛠️ What I Build</h3>
+### ☁️ Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=for-the-badge&logo=GNU%20Bash&logoColor=white)
 
-<ul style="line-height:1.8;color:#c9d1d9;">
-  <li>Java backend applications with clean service-layer design</li>
-  <li>REST APIs integrated with relational databases</li>
-  <li>Data-driven projects applying ML concepts to real datasets</li>
-  <li>Small-to-medium systems focused on correctness and maintainability</li>
-</ul>
+<br />
 
-<h3>📌 Featured Work</h3>
+## 🧬 Featured Projects
 
-<ul style="line-height:1.8;color:#c9d1d9;">
-  <li><strong>Face-Swap Deepfake Detection</strong> — Python, TensorFlow, OpenCV</li>
-  <li><strong>Student Management System</strong> — Java, MySQL, Hibernate</li>
-  <li><strong>StepWise Fitness App</strong> — Java, Firebase</li>
-</ul>
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **🕵️‍♂️ Deepfake Detection** | `Python` `TensorFlow` `OpenCV` | A Digital Forensics solution designed to detect synthetic media manipulation. Implemented complex **CNN architectures** to ensure high-accuracy detection rates. |
+| **🎓 Student Mgmt System** | `Java` `MySQL` `Hibernate` | A robust desktop enterprise application focused on relational data integrity. Architected a clean **Service Layer** to separate business logic from DB operations. |
+| **🏃‍♂️ StepWise Fitness** | `Java` `Firebase` `Android` | Real-time activity tracking app integrated with mobile sensors. Utilized **NoSQL cloud databases** for instant data synchronization across devices. |
 
-<h3>🤝 Let’s Connect</h3>
+<br />
 
-<p style="line-height:1.8;">
-  <a href="https://www.linkedin.com/in/bhanushamdasani" style="color:#58a6ff;text-decoration:none;">LinkedIn</a> ·
-  <a href="mailto:bhanushamdasani1@gmail.com" style="color:#58a6ff;text-decoration:none;">Email</a> ·
-  <a href="https://medium.com/@bhanushamdasani" style="color:#58a6ff;text-decoration:none;">Medium</a>
-</p>
-
-<img
-  src="https://capsule-render.vercel.app/api?type=wave&height=70&section=footer&color=gradient"
-  width="100%"
-  alt="footer"
-/>
-
-<p style="margin-top:20px;color:#8b949e;font-size:14px;">
-  Backend • Databases • APIs • Data Foundations
-</p>
-
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+  <br />
+  <h3>📍 Let's build something scalable together!</h3>
 </div>
