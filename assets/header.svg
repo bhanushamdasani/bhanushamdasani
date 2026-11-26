@@ -1,66 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 245" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="100%" height="100%">
   <defs>
     <!-- Background Card Gradient (Luminous White & Soft Slate) -->
-    <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="headerWhiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
 
     <!-- Vibrant Gradient Accent for Title -->
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="40%" stop-color="#1E293B"/>
+      <stop offset="60%" stop-color="#1E293B"/>
       <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
 
-    <!-- Divider Animated Flow -->
-    <linearGradient id="glowDivider" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.2"/>
+    <!-- Animated Divider Gradient -->
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.3"/>
     </linearGradient>
 
-    <!-- Drop Shadow Filter -->
-    <filter id="cardShadow" x="-2%" y="-4%" width="104%" height="110%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    <!-- Subtle Premium Drop Shadow -->
+    <filter id="softShadow" x="-2%" y="-3%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.06"/>
     </filter>
 
     <style>
       .mono { font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
       
-      @keyframes shimmerLine {
+      @keyframes dashAnim {
         0% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: 40; }
+        100% { stroke-dashoffset: 36; }
       }
-      .animated-shimmer {
-        stroke-dasharray: 8 6;
-        animation: shimmerLine 2s linear infinite;
+      .animated-line {
+        stroke-dasharray: 8 4;
+        animation: dashAnim 1.8s linear infinite;
       }
     </style>
   </defs>
 
-  <!-- Base Container Card with Shadow -->
-  <rect x="2" y="2" width="846" height="241" rx="16" fill="url(#headerBg)" stroke="#E2E8F0" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <!-- Container Box -->
+  <rect x="2" y="2" width="846" height="236" rx="14" fill="url(#headerWhiteBg)" stroke="#CBD5E1" stroke-width="1.2" filter="url(#softShadow)"/>
 
   <!-- Top Terminal Bar -->
-  <rect x="2" y="2" width="846" height="38" rx="16" fill="#F8FAFC"/>
-  <line x1="2" y1="40" x2="848" y2="40" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="2" y="2" width="846" height="36" rx="14" fill="#F8FAFC"/>
+  <line x1="2" y1="38" x2="848" y2="38" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- macOS Control Dots -->
-  <circle cx="24" cy="21" r="5" fill="#EF4444"/>
-  <circle cx="40" cy="21" r="5" fill="#F59E0B"/>
-  <circle cx="56" cy="21" r="5" fill="#10B981"/>
+  <circle cx="22" cy="20" r="5" fill="#EF4444"/>
+  <circle cx="38" cy="20" r="5" fill="#F59E0B"/>
+  <circle cx="54" cy="20" r="5" fill="#10B981"/>
 
   <!-- Console Path -->
-  <text x="76" y="25" fill="#64748B" font-size="11.5" class="mono" font-weight="500">bhanushamdasani@system:~ (main) • honours-in-data-science</text>
+  <text x="74" y="24" fill="#64748B" font-size="11" class="mono" font-weight="500">bhanushamdasani@system:~ (main) • honours-in-data-science</text>
 
-  <!-- Pulsing Live Status Pill -->
-  <g transform="translate(640, 11)">
-    <rect width="195" height="20" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <!-- Live Pulsing Status Pill -->
+  <g transform="translate(638, 9)">
+    <rect width="198" height="20" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
     
-    <!-- Animated Radar Pulse Rings -->
+    <!-- Pulsing Radar Animation -->
     <circle cx="16" cy="10" r="4" fill="#059669"/>
     <circle cx="16" cy="10" r="4" fill="#10B981" opacity="0.6">
       <animate attributeName="r" values="4;9;4" dur="2s" repeatCount="indefinite"/>
@@ -71,48 +71,48 @@
       <animate attributeName="opacity" values="0.4;0;0.4" dur="2s" repeatCount="indefinite"/>
     </circle>
 
-    <text x="27" y="14" fill="#047857" font-size="10" class="mono" font-weight="700" letter-spacing="0.5">OPEN TO WORK · AI/ML</text>
+    <text x="27" y="14" fill="#047857" font-size="9.5" class="mono" font-weight="700" letter-spacing="0.5">OPEN TO WORK · AI/ML</text>
   </g>
 
-  <!-- Name & Branding -->
-  <text x="32" y="85" fill="url(#titleGrad)" font-size="34" class="sans" font-weight="800" letter-spacing="-0.5">BHANU SHAMDASANI</text>
+  <!-- Hero Header Typography -->
+  <text x="32" y="82" fill="url(#titleGrad)" font-size="33" class="sans" font-weight="800" letter-spacing="-0.5">BHANU SHAMDASANI</text>
   
-  <text x="32" y="111" fill="#2563EB" font-size="13.5" class="mono" font-weight="700" letter-spacing="1">AI BUILDER &amp; FORWARD DEPLOYED SYSTEMS ENGINEER</text>
+  <text x="32" y="107" fill="#2563EB" font-size="13" class="mono" font-weight="700" letter-spacing="1.2">AI BUILDER &amp; FORWARD DEPLOYED SYSTEMS ENGINEER</text>
 
-  <text x="32" y="133" fill="#475569" font-size="13" class="sans">
+  <text x="32" y="129" fill="#475569" font-size="12.5" class="sans">
     Computer Engineering graduate (Honours in Data Science) · VESIT Mumbai · Delivering customer-facing AI via Plan–Build–Review.
   </text>
 
-  <!-- Animated Divider Line -->
-  <line x1="32" y1="149" x2="818" y2="149" stroke="url(#glowDivider)" stroke-width="1.5" class="animated-shimmer"/>
+  <!-- Animated Divider -->
+  <line x1="32" y1="145" x2="818" y2="145" stroke="url(#shimmerGrad)" stroke-width="1.5" class="animated-line"/>
 
   <!-- 4 Recruiter Metric Cards (Luminous White Card Aesthetic) -->
   <!-- Metric 1 -->
-  <g transform="translate(32, 165)">
-    <rect width="182" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="14" y="24" fill="#64748B" font-size="10.5" class="mono" font-weight="600">EDUCATION</text>
+  <g transform="translate(32, 160)">
+    <rect width="182" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#64748B" font-size="10" class="mono" font-weight="600">EDUCATION</text>
     <text x="14" y="46" fill="#0F172A" font-size="14" class="sans" font-weight="800">8.62 CGPA <tspan fill="#64748B" font-size="11" font-weight="500">· VESIT</tspan></text>
   </g>
 
   <!-- Metric 2 -->
-  <g transform="translate(228, 165)">
-    <rect width="190" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="14" y="24" fill="#0284C7" font-size="10.5" class="mono" font-weight="600">LIVE PRODUCTION</text>
-    <text x="14" y="46" fill="#0284C7" font-size="14" class="sans" font-weight="800">50+ Phones/Day <tspan fill="#64748B" font-size="11" font-weight="500">· PWA</tspan></text>
+  <g transform="translate(228, 160)">
+    <rect width="190" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#0284C7" font-size="10" class="mono" font-weight="600">CLIENT PRODUCTION</text>
+    <text x="14" y="46" fill="#0284C7" font-size="14" class="sans" font-weight="800">50+ Phones/Day <tspan fill="#64748B" font-size="11" font-weight="500">· Retail PWA</tspan></text>
   </g>
 
   <!-- Metric 3 -->
-  <g transform="translate(432, 165)">
-    <rect width="186" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="14" y="24" fill="#7C3AED" font-size="10.5" class="mono" font-weight="600">DEEP LEARNING</text>
+  <g transform="translate(432, 160)">
+    <rect width="186" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#7C3AED" font-size="10" class="mono" font-weight="600">COMPUTER VISION</text>
     <text x="14" y="46" fill="#7C3AED" font-size="14" class="sans" font-weight="800">79.9% Acc <tspan fill="#64748B" font-size="11" font-weight="500">· Deepfake</tspan></text>
   </g>
 
   <!-- Metric 4 -->
-  <g transform="translate(632, 165)">
-    <rect width="186" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-    <text x="14" y="24" fill="#059669" font-size="10.5" class="mono" font-weight="600">INFRASTRUCTURE</text>
-    <text x="14" y="46" fill="#059669" font-size="14" class="sans" font-weight="800">AWS + GCP <tspan fill="#64748B" font-size="11" font-weight="500">· Benchmarked</tspan></text>
+  <g transform="translate(632, 160)">
+    <rect width="186" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#059669" font-size="10" class="mono" font-weight="600">INFRASTRUCTURE</text>
+    <text x="14" y="46" fill="#059669" font-size="14" class="sans" font-weight="800">AWS + GCP <tspan fill="#64748B" font-size="11" font-weight="500">· Profiled Latency</tspan></text>
   </g>
 
 </svg>

@@ -3,7 +3,7 @@
     <!-- Background Card Gradient -->
     <linearGradient id="pbrWhiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
 
@@ -27,7 +27,7 @@
 
     <!-- Drop Shadow Filter -->
     <filter id="pbrShadow" x="-2%" y="-3%" width="104%" height="108%">
-      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.05"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.05"/>
     </filter>
 
     <style>
@@ -37,28 +37,28 @@
   </defs>
 
   <!-- Container Box -->
-  <rect x="2" y="2" width="846" height="301" rx="16" fill="url(#pbrWhiteBg)" stroke="#E2E8F0" stroke-width="1.5" filter="url(#pbrShadow)"/>
+  <rect x="2" y="2" width="846" height="301" rx="14" fill="url(#pbrWhiteBg)" stroke="#CBD5E1" stroke-width="1.2" filter="url(#pbrShadow)"/>
 
   <!-- Top Title Header -->
-  <g transform="translate(30, 28)">
-    <text x="0" y="0" fill="#2563EB" font-size="11.5" class="mono" font-weight="700" letter-spacing="1.8">◈ THE OPERATING PROTOCOL</text>
-    <text x="220" y="0" fill="#0F172A" font-size="13.5" class="sans" font-weight="800">PLAN <tspan fill="#94A3B8">➔</tspan> BUILD <tspan fill="#94A3B8">➔</tspan> REVIEW</text>
-    <text x="510" y="0" fill="#64748B" font-size="11.5" class="mono">Agentic Velocity × Production Rigor</text>
+  <g transform="translate(30, 26)">
+    <text x="0" y="0" fill="#2563EB" font-size="11" class="mono" font-weight="700" letter-spacing="1.5">◈ THE OPERATING PROTOCOL</text>
+    <text x="215" y="0" fill="#0F172A" font-size="13" class="sans" font-weight="800">PLAN <tspan fill="#94A3B8">➔</tspan> BUILD <tspan fill="#94A3B8">➔</tspan> REVIEW</text>
+    <text x="520" y="0" fill="#64748B" font-size="11" class="mono">Agentic Speed × Production Rigor</text>
   </g>
 
-  <line x1="30" y1="42" x2="820" y2="42" stroke="#E2E8F0" stroke-width="1.2"/>
+  <line x1="30" y1="38" x2="820" y2="38" stroke="#E2E8F0" stroke-width="1"/>
 
   <!-- ================= CARD 1: PLAN ================= -->
-  <g transform="translate(30, 56)">
-    <rect width="236" height="212" rx="12" fill="url(#c1White)" stroke="#BAE6FD" stroke-width="1.5"/>
+  <g transform="translate(30, 52)">
+    <rect width="236" height="216" rx="10" fill="url(#c1White)" stroke="#BAE6FD" stroke-width="1.5"/>
     
     <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="98" height="22" rx="6" fill="#E0F2FE"/>
+    <rect x="14" y="14" width="96" height="22" rx="5" fill="#E0F2FE"/>
     <circle cx="26" cy="25" r="3.5" fill="#0284C7"/>
-    <text x="34" y="29" fill="#0369A1" font-size="10.5" class="mono" font-weight="700">01 // PLAN</text>
+    <text x="34" y="29" fill="#0369A1" font-size="10" class="mono" font-weight="700">01 // PLAN</text>
 
     <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Scoping &amp; Architecture</text>
+    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Scoping &amp; Architecture</text>
 
     <!-- Bullet Points -->
     <text x="14" y="82" fill="#0284C7" font-size="12" class="mono">▸</text>
@@ -83,16 +83,16 @@
   </g>
 
   <!-- ================= CARD 2: BUILD ================= -->
-  <g transform="translate(306, 56)">
-    <rect width="236" height="212" rx="12" fill="url(#c2White)" stroke="#C7D2FE" stroke-width="1.5"/>
+  <g transform="translate(306, 52)">
+    <rect width="236" height="216" rx="10" fill="url(#c2White)" stroke="#C7D2FE" stroke-width="1.5"/>
     
     <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="104" height="22" rx="6" fill="#EEF2FF"/>
+    <rect x="14" y="14" width="102" height="22" rx="5" fill="#EEF2FF"/>
     <circle cx="26" cy="25" r="3.5" fill="#4F46E5"/>
-    <text x="34" y="29" fill="#4338CA" font-size="10.5" class="mono" font-weight="700">02 // BUILD</text>
+    <text x="34" y="29" fill="#4338CA" font-size="10" class="mono" font-weight="700">02 // BUILD</text>
 
     <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Agentic Execution</text>
+    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Agentic Execution</text>
 
     <!-- Bullet Points -->
     <text x="14" y="82" fill="#6366F1" font-size="12" class="mono">▸</text>
@@ -117,16 +117,16 @@
   </g>
 
   <!-- ================= CARD 3: REVIEW ================= -->
-  <g transform="translate(582, 56)">
-    <rect width="236" height="212" rx="12" fill="url(#c3White)" stroke="#A7F3D0" stroke-width="1.5"/>
+  <g transform="translate(582, 52)">
+    <rect width="236" height="216" rx="10" fill="url(#c3White)" stroke="#A7F3D0" stroke-width="1.5"/>
     
     <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="112" height="22" rx="6" fill="#ECFDF5"/>
+    <rect x="14" y="14" width="110" height="22" rx="5" fill="#ECFDF5"/>
     <circle cx="26" cy="25" r="3.5" fill="#059669"/>
-    <text x="34" y="29" fill="#047857" font-size="10.5" class="mono" font-weight="700">03 // REVIEW</text>
+    <text x="34" y="29" fill="#047857" font-size="10" class="mono" font-weight="700">03 // REVIEW</text>
 
     <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Empirical Validation</text>
+    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Empirical Validation</text>
 
     <!-- Bullet Points -->
     <text x="14" y="82" fill="#10B981" font-size="12" class="mono">▸</text>
@@ -142,10 +142,10 @@
     <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">with operators in production</text>
   </g>
 
-  <!-- ================= ANIMATED FEEDBACK LOOP CONVEYOR ================= -->
+  <!-- Animated Feedback Loop Conveyor -->
   <path d="M 700 278 C 700 296, 148 296, 148 278" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="8 6">
     <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/>
   </path>
   <polygon points="144,277 148,270 152,277" fill="#2563EB"/>
-  <text x="425" y="294" fill="#2563EB" font-size="9.5" class="mono" font-weight="700" text-anchor="middle" letter-spacing="1">● CONTINUOUS PRODUCTION FEEDBACK LOOP ●</text>
+  <text x="425" y="294" fill="#2563EB" font-size="9" class="mono" font-weight="700" text-anchor="middle" letter-spacing="1">● CONTINUOUS PRODUCTION FEEDBACK LOOP ●</text>
 </svg>

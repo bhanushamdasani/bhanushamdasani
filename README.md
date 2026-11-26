@@ -1,31 +1,23 @@
 <div align="center">
 
-<!-- Animated Luminous Header SVG -->
-<img src="./assets/header.svg" width="100%" alt="Bhanu Shamdasani - Header" />
+<!-- Luminous White Header SVG -->
+<img src="./assets/header.svg?v=4" width="100%" alt="Bhanu Shamdasani - Header" />
 
-<br/><br/>
-
-<!-- Dynamic Typing Subtitle in Electric Blue -->
+<!-- Dynamic Animated Typing Subtitle -->
 <a href="https://github.com/bhanushamdasani">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=650&lines=AI+Builder+%26+Forward+Deployed+Engineer;Delivering+via+Plan+%E2%80%94+Build+%E2%80%94+Review+Loop;LLM+%2F+RAG+Systems+%C2%B7+Computer+Vision+%C2%B7+Audio+ML;B.E.+Honours+in+Data+Science+%C2%B7+VESIT+Mumbai+(8.62+CGPA)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=2563EB&center=true&vCenter=true&width=750&lines=AI+Builder+%26+Forward+Deployed+Engineer;Delivering+via+Plan+%E2%80%94+Build+%E2%80%94+Review+Loop;LLM+%26+RAG+Systems+%C2%B7+Computer+Vision+%C2%B7+Audio+ML;VESIT+Mumbai+%C2%B7+Honours+in+Data+Science+(8.62+CGPA)" alt="Typing SVG" />
 </a>
 
-<br/><br/>
-
-<!-- Quick Connect Pill Badges -->
-<a href="mailto:bhanushamdasani17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bhanushamdasani17%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-&nbsp;
-<a href="https://linkedin.com/in/bhanushamdasani"><img src="https://img.shields.io/badge/LINKEDIN-bhanushamdasani-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-&nbsp;
-<a href="https://github.com/bhanushamdasani"><img src="https://img.shields.io/badge/GITHUB-bhanushamdasani-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-&nbsp;
-<a href="https://medium.com/@bhanushamdasani"><img src="https://img.shields.io/badge/MEDIUM-%40bhanushamdasani-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-&nbsp;
-<a href="https://maps.google.com"><img src="https://img.shields.io/badge/LOCATION-Nagpur%20%7C%20Mumbai%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/></a>
+<!-- Unified Compact Quick-Connect Row -->
+<p>
+  <a href="mailto:bhanushamdasani17@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
+  <a href="https://linkedin.com/in/bhanushamdasani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://github.com/bhanushamdasani"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
+  <a href="https://medium.com/@bhanushamdasani"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>&nbsp;
+  <a href="https://maps.google.com"><img src="https://img.shields.io/badge/Location-Nagpur%20%2F%20Mumbai-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/></a>
+</p>
 
 </div>
-
-<br/>
 
 ---
 
@@ -44,8 +36,8 @@ I specialize in deconstructing ambiguous client requirements into scoped technic
 
 <div align="center">
 
-<!-- Animated Flow Conveyor Architecture Graphic -->
-<img src="./assets/plan-build-review.svg" width="100%" alt="Plan Build Review Animated Architecture" />
+<!-- Animated Conveyor Flow Vector Graphic -->
+<img src="./assets/plan-build-review.svg?v=4" width="100%" alt="Plan Build Review Animated Architecture" />
 
 </div>
 
@@ -145,5 +137,19 @@ I specialize in deconstructing ambiguous client requirements into scoped technic
 ---
 
 <div align="center">
-<sub>Nagpur & Mumbai, India &nbsp;·&nbsp; Open to AI/ML & Forward Deployed Roles &nbsp;·&nbsp; <a href="mailto:bhanushamdasani17@gmail.com">Get in Touch</a></sub>
+
+<!-- Modern Top-Engineer Status Footer -->
+<img src="./assets/footer.svg?v=4" width="100%" alt="Footer Status" />
+
+<br/><br/>
+
+<a href="mailto:bhanushamdasani17@gmail.com"><b>Get in Touch</b></a> &nbsp;•&nbsp; 
+<a href="https://linkedin.com/in/bhanushamdasani"><b>LinkedIn</b></a> &nbsp;•&nbsp; 
+<a href="https://github.com/bhanushamdasani"><b>GitHub</b></a> &nbsp;•&nbsp; 
+<a href="https://medium.com/@bhanushamdasani"><b>Medium</b></a>
+
+<br/>
+
+<sub>© 2026 Bhanu Shamdasani · Engineered with precision and delivered via the Plan–Build–Review loop</sub>
+
 </div>
