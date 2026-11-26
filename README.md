@@ -28,7 +28,7 @@ I am a **Computer Engineering graduate (Honours in Data Science)** from VESIT Mu
 I specialize in deconstructing ambiguous client requirements into scoped technical roadmaps, then accelerating delivery through **agentic workflows** (Claude Code, Google Antigravity). Whether it is building an offline-first inventory management system tracking IMEI histories for a live retail store, or cross-deploying ML inference pipelines across AWS and GCP to evaluate latency trade-offs — I care about software that performs reliably under real-world operational constraints.
 
 * **Target Roles:** AI/ML Engineer · AI Builder · Forward Deployed Software Engineer (FDE).
-* **Location:** Bangalore/ Hyderabad/ Mumbai/ Pune/ Nagpur / Mumbai, India (Open to On-Site, Hybrid & Remote).
+* **Location:** Bangalore/ Hyderabad/ Mumbai/ Pune/ Nagpur,India (Open to On-Site, Hybrid & Remote).
 
 ---
 
