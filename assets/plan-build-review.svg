@@ -1,39 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 290" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 305" width="100%" height="100%">
   <defs>
-    <linearGradient id="pbrBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080B11"/>
-      <stop offset="50%" stop-color="#0D131F"/>
-      <stop offset="100%" stop-color="#080B11"/>
+    <!-- Background Card Gradient -->
+    <linearGradient id="pbrWhiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
 
-    <!-- Card 1 Gradient -->
-    <linearGradient id="c1Grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.6"/>
+    <!-- Card 1 Gradient (Sky Blue) -->
+    <linearGradient id="c1White" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
 
-    <!-- Card 2 Gradient -->
-    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.6"/>
+    <!-- Card 2 Gradient (Indigo) -->
+    <linearGradient id="c2White" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
 
-    <!-- Card 3 Gradient -->
-    <linearGradient id="c3Grad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.6"/>
+    <!-- Card 3 Gradient (Emerald) -->
+    <linearGradient id="c3White" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
     </linearGradient>
 
-    <!-- Arrow Gradient -->
-    <linearGradient id="arrowGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
-    </linearGradient>
-
-    <linearGradient id="arrowGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818CF8"/>
-      <stop offset="100%" stop-color="#34D399"/>
-    </linearGradient>
+    <!-- Drop Shadow Filter -->
+    <filter id="pbrShadow" x="-2%" y="-3%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.05"/>
+    </filter>
 
     <style>
       .mono { font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace; }
@@ -42,106 +37,115 @@
   </defs>
 
   <!-- Container Box -->
-  <rect x="1" y="1" width="848" height="288" rx="14" fill="url(#pbrBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="846" height="301" rx="16" fill="url(#pbrWhiteBg)" stroke="#E2E8F0" stroke-width="1.5" filter="url(#pbrShadow)"/>
 
   <!-- Top Title Header -->
   <g transform="translate(30, 28)">
-    <text x="0" y="0" fill="#38BDF8" font-size="11" class="mono" font-weight="700" letter-spacing="2">◈ THE OPERATING PROTOCOL</text>
-    <text x="210" y="0" fill="#E2E8F0" font-size="13" class="sans" font-weight="700">PLAN <tspan fill="#64748B">➔</tspan> BUILD <tspan fill="#64748B">➔</tspan> REVIEW</text>
-    <text x="520" y="0" fill="#64748B" font-size="11.5" class="mono">Agentic Speed × Production Rigor</text>
+    <text x="0" y="0" fill="#2563EB" font-size="11.5" class="mono" font-weight="700" letter-spacing="1.8">◈ THE OPERATING PROTOCOL</text>
+    <text x="220" y="0" fill="#0F172A" font-size="13.5" class="sans" font-weight="800">PLAN <tspan fill="#94A3B8">➔</tspan> BUILD <tspan fill="#94A3B8">➔</tspan> REVIEW</text>
+    <text x="510" y="0" fill="#64748B" font-size="11.5" class="mono">Agentic Velocity × Production Rigor</text>
   </g>
 
-  <line x1="30" y1="42" x2="820" y2="42" stroke="#1E293B" stroke-width="1"/>
+  <line x1="30" y1="42" x2="820" y2="42" stroke="#E2E8F0" stroke-width="1.2"/>
 
   <!-- ================= CARD 1: PLAN ================= -->
   <g transform="translate(30, 56)">
-    <rect width="236" height="204" rx="10" fill="url(#c1Grad)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect width="236" height="212" rx="12" fill="url(#c1White)" stroke="#BAE6FD" stroke-width="1.5"/>
     
-    <!-- Step Badge -->
-    <rect x="14" y="14" width="92" height="20" rx="4" fill="#0C4A6E" fill-opacity="0.8"/>
-    <text x="20" y="28" fill="#38BDF8" font-size="10" class="mono" font-weight="700">01 // PLAN</text>
+    <!-- Step Badge with Pulsing Dot -->
+    <rect x="14" y="14" width="98" height="22" rx="6" fill="#E0F2FE"/>
+    <circle cx="26" cy="25" r="3.5" fill="#0284C7"/>
+    <text x="34" y="29" fill="#0369A1" font-size="10.5" class="mono" font-weight="700">01 // PLAN</text>
 
     <!-- Card Title -->
-    <text x="14" y="55" fill="#F8FAFC" font-size="14" class="sans" font-weight="700">Scoping &amp; Architecture</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Scoping &amp; Architecture</text>
 
     <!-- Bullet Points -->
-    <text x="14" y="78" fill="#38BDF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="78" fill="#94A3B8" font-size="11" class="sans">Translate client needs into</text>
-    <text x="26" y="93" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">strict specs &amp; data contracts</text>
+    <text x="14" y="82" fill="#0284C7" font-size="12" class="mono">▸</text>
+    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">Translate client needs into</text>
+    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">strict specs &amp; data contracts</text>
 
-    <text x="14" y="118" fill="#38BDF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="118" fill="#94A3B8" font-size="11" class="sans">Architect RAG chunking,</text>
-    <text x="26" y="133" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">vector index &amp; API schemas</text>
+    <text x="14" y="124" fill="#0284C7" font-size="12" class="mono">▸</text>
+    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Architect RAG chunking,</text>
+    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">vector index &amp; API schemas</text>
 
-    <text x="14" y="158" fill="#38BDF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="158" fill="#94A3B8" font-size="11" class="sans">Map failure modes &amp; latency</text>
-    <text x="26" y="173" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">bottlenecks before writing code</text>
+    <text x="14" y="166" fill="#0284C7" font-size="12" class="mono">▸</text>
+    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Pre-map failure modes &amp; latency</text>
+    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">bottlenecks before execution</text>
   </g>
 
-  <!-- Flow Connector 1 -> 2 -->
-  <g transform="translate(272, 150)">
-    <line x1="0" y1="0" x2="20" y2="0" stroke="url(#arrowGrad1)" stroke-width="2"/>
-    <polygon points="20,-4 28,0 20,4" fill="#818CF8"/>
+  <!-- Animated Flow Connector 1 -> 2 -->
+  <g transform="translate(272, 154)">
+    <line x1="0" y1="0" x2="24" y2="0" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="6,4">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="24,-4 32,0 24,4" fill="#6366F1"/>
   </g>
 
   <!-- ================= CARD 2: BUILD ================= -->
   <g transform="translate(306, 56)">
-    <rect width="236" height="204" rx="10" fill="url(#c2Grad)" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect width="236" height="212" rx="12" fill="url(#c2White)" stroke="#C7D2FE" stroke-width="1.5"/>
     
-    <!-- Step Badge -->
-    <rect x="14" y="14" width="98" height="20" rx="4" fill="#312E81" fill-opacity="0.8"/>
-    <text x="20" y="28" fill="#A5B4FC" font-size="10" class="mono" font-weight="700">02 // BUILD</text>
+    <!-- Step Badge with Pulsing Dot -->
+    <rect x="14" y="14" width="104" height="22" rx="6" fill="#EEF2FF"/>
+    <circle cx="26" cy="25" r="3.5" fill="#4F46E5"/>
+    <text x="34" y="29" fill="#4338CA" font-size="10.5" class="mono" font-weight="700">02 // BUILD</text>
 
     <!-- Card Title -->
-    <text x="14" y="55" fill="#F8FAFC" font-size="14" class="sans" font-weight="700">Agentic Execution</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Agentic Execution</text>
 
     <!-- Bullet Points -->
-    <text x="14" y="78" fill="#818CF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="78" fill="#94A3B8" font-size="11" class="sans">High-velocity dev with</text>
-    <text x="26" y="93" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">Claude Code &amp; Antigravity</text>
+    <text x="14" y="82" fill="#6366F1" font-size="12" class="mono">▸</text>
+    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">High-velocity dev with</text>
+    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">Claude Code &amp; Antigravity</text>
 
-    <text x="14" y="118" fill="#818CF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="118" fill="#94A3B8" font-size="11" class="sans">Modular, typed codebases:</text>
-    <text x="26" y="133" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">FastAPI, React/PWA, PyTorch</text>
+    <text x="14" y="124" fill="#6366F1" font-size="12" class="mono">▸</text>
+    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Modular, typed codebases:</text>
+    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">FastAPI, React/PWA, PyTorch</text>
 
-    <text x="14" y="158" fill="#818CF8" font-size="11" class="mono">▸</text>
-    <text x="26" y="158" fill="#94A3B8" font-size="11" class="sans">Turn scoped client concepts</text>
-    <text x="26" y="173" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">into working MVPs in days</text>
+    <text x="14" y="166" fill="#6366F1" font-size="12" class="mono">▸</text>
+    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Turn scoped client concepts</text>
+    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">into working MVPs in days</text>
   </g>
 
-  <!-- Flow Connector 2 -> 3 -->
-  <g transform="translate(548, 150)">
-    <line x1="0" y1="0" x2="20" y2="0" stroke="url(#arrowGrad2)" stroke-width="2"/>
-    <polygon points="20,-4 28,0 20,4" fill="#34D399"/>
+  <!-- Animated Flow Connector 2 -> 3 -->
+  <g transform="translate(548, 154)">
+    <line x1="0" y1="0" x2="24" y2="0" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="6,4">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/>
+    </line>
+    <polygon points="24,-4 32,0 24,4" fill="#10B981"/>
   </g>
 
   <!-- ================= CARD 3: REVIEW ================= -->
   <g transform="translate(582, 56)">
-    <rect width="236" height="204" rx="10" fill="url(#c3Grad)" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect width="236" height="212" rx="12" fill="url(#c3White)" stroke="#A7F3D0" stroke-width="1.5"/>
     
-    <!-- Step Badge -->
-    <rect x="14" y="14" width="104" height="20" rx="4" fill="#064E3B" fill-opacity="0.8"/>
-    <text x="20" y="28" fill="#6EE7B7" font-size="10" class="mono" font-weight="700">03 // REVIEW</text>
+    <!-- Step Badge with Pulsing Dot -->
+    <rect x="14" y="14" width="112" height="22" rx="6" fill="#ECFDF5"/>
+    <circle cx="26" cy="25" r="3.5" fill="#059669"/>
+    <text x="34" y="29" fill="#047857" font-size="10.5" class="mono" font-weight="700">03 // REVIEW</text>
 
     <!-- Card Title -->
-    <text x="14" y="55" fill="#F8FAFC" font-size="14" class="sans" font-weight="700">Empirical Validation</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans" font-weight="800">Empirical Validation</text>
 
     <!-- Bullet Points -->
-    <text x="14" y="78" fill="#34D399" font-size="11" class="mono">▸</text>
-    <text x="26" y="78" fill="#94A3B8" font-size="11" class="sans">Rigorous model evaluation:</text>
-    <text x="26" y="93" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">Precision-Recall &amp; Saliency</text>
+    <text x="14" y="82" fill="#10B981" font-size="12" class="mono">▸</text>
+    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">Rigorous model evaluation:</text>
+    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">Precision-Recall &amp; Saliency</text>
 
-    <text x="14" y="118" fill="#34D399" font-size="11" class="mono">▸</text>
-    <text x="26" y="118" fill="#94A3B8" font-size="11" class="sans">Benchmark latency &amp; cold-starts</text>
-    <text x="26" y="133" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">across AWS (EC2) &amp; GCP (Run)</text>
+    <text x="14" y="124" fill="#10B981" font-size="12" class="mono">▸</text>
+    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Benchmark latency &amp; cold-starts</text>
+    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">across AWS (EC2) &amp; GCP (Run)</text>
 
-    <text x="14" y="158" fill="#34D399" font-size="11" class="mono">▸</text>
-    <text x="26" y="158" fill="#94A3B8" font-size="11" class="sans">Close continuous feedback loop</text>
-    <text x="26" y="173" fill="#E2E8F0" font-size="11" class="sans" font-weight="600">with operators in production</text>
+    <text x="14" y="166" fill="#10B981" font-size="12" class="mono">▸</text>
+    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Close continuous feedback loop</text>
+    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">with operators in production</text>
   </g>
 
-  <!-- Bottom Feedback Loop Arc (Subtle indicator) -->
-  <path d="M 700 268 C 700 282, 148 282, 148 268" fill="none" stroke="#334155" stroke-dasharray="4 4" stroke-width="1.2"/>
-  <polygon points="144,267 148,260 152,267" fill="#38BDF8"/>
-  <text x="425" y="280" fill="#64748B" font-size="9" class="mono" text-anchor="middle">CONTINUOUS PRODUCTION FEEDBACK LOOP</text>
+  <!-- ================= ANIMATED FEEDBACK LOOP CONVEYOR ================= -->
+  <path d="M 700 278 C 700 296, 148 296, 148 278" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <polygon points="144,277 148,270 152,277" fill="#2563EB"/>
+  <text x="425" y="294" fill="#2563EB" font-size="9.5" class="mono" font-weight="700" text-anchor="middle" letter-spacing="1">● CONTINUOUS PRODUCTION FEEDBACK LOOP ●</text>
 </svg>

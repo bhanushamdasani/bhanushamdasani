@@ -1,95 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 245" width="100%" height="100%">
   <defs>
-    <!-- Background Gradient -->
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#080B11"/>
-      <stop offset="50%" stop-color="#0F172A"/>
-      <stop offset="100%" stop-color="#090D16"/>
-    </linearGradient>
-
-    <!-- Accent Glow Gradient -->
-    <radialGradient id="glow" cx="80%" cy="20%" r="60%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#080B11" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Text Gradient -->
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Background Card Gradient (Luminous White & Soft Slate) -->
+    <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="60%" stop-color="#F1F5F9"/>
-      <stop offset="100%" stop-color="#94A3B8"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
 
-    <!-- Cyan Line Gradient -->
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.8"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.5"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <!-- Vibrant Gradient Accent for Title -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="40%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
+
+    <!-- Divider Animated Flow -->
+    <linearGradient id="glowDivider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="cardShadow" x="-2%" y="-4%" width="104%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
 
     <style>
       .mono { font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      
+      @keyframes shimmerLine {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 40; }
+      }
+      .animated-shimmer {
+        stroke-dasharray: 8 6;
+        animation: shimmerLine 2s linear infinite;
+      }
     </style>
   </defs>
 
-  <!-- Container Box -->
-  <rect x="1" y="1" width="848" height="238" rx="14" fill="url(#bgGrad)" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="1" y="1" width="848" height="238" rx="14" fill="url(#glow)"/>
+  <!-- Base Container Card with Shadow -->
+  <rect x="2" y="2" width="846" height="241" rx="16" fill="url(#headerBg)" stroke="#E2E8F0" stroke-width="1.5" filter="url(#cardShadow)"/>
 
-  <!-- Window Chrome Topbar -->
-  <line x1="1" y1="38" x2="849" y2="38" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="22" cy="19" r="5" fill="#EF4444" opacity="0.85"/>
-  <circle cx="38" cy="19" r="5" fill="#F59E0B" opacity="0.85"/>
-  <circle cx="54" cy="19" r="5" fill="#10B981" opacity="0.85"/>
+  <!-- Top Terminal Bar -->
+  <rect x="2" y="2" width="846" height="38" rx="16" fill="#F8FAFC"/>
+  <line x1="2" y1="40" x2="848" y2="40" stroke="#E2E8F0" stroke-width="1"/>
 
-  <text x="74" y="23" fill="#64748B" font-size="11" class="mono" font-weight="500">bhanushamdasani@system: ~ (main)</text>
+  <!-- macOS Control Dots -->
+  <circle cx="24" cy="21" r="5" fill="#EF4444"/>
+  <circle cx="40" cy="21" r="5" fill="#F59E0B"/>
+  <circle cx="56" cy="21" r="5" fill="#10B981"/>
 
-  <!-- Live Status Tag -->
-  <rect x="670" y="10" width="165" height="20" rx="10" fill="#064E3B" fill-opacity="0.6" stroke="#059669" stroke-width="1"/>
-  <circle cx="682" cy="20" r="3.5" fill="#34D399"/>
-  <text x="692" y="24" fill="#34D399" font-size="10" class="mono" font-weight="600" letter-spacing="0.5">OPEN TO WORK · AI/ML</text>
+  <!-- Console Path -->
+  <text x="76" y="25" fill="#64748B" font-size="11.5" class="mono" font-weight="500">bhanushamdasani@system:~ (main) • honours-in-data-science</text>
 
-  <!-- Main Hero Titles -->
-  <text x="32" y="85" fill="url(#textGrad)" font-size="34" class="sans" font-weight="800" letter-spacing="-0.5">BHANU SHAMDASANI</text>
+  <!-- Pulsing Live Status Pill -->
+  <g transform="translate(640, 11)">
+    <rect width="195" height="20" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    
+    <!-- Animated Radar Pulse Rings -->
+    <circle cx="16" cy="10" r="4" fill="#059669"/>
+    <circle cx="16" cy="10" r="4" fill="#10B981" opacity="0.6">
+      <animate attributeName="r" values="4;9;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="16" cy="10" r="4" fill="#34D399" opacity="0.3">
+      <animate attributeName="r" values="4;13;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="27" y="14" fill="#047857" font-size="10" class="mono" font-weight="700" letter-spacing="0.5">OPEN TO WORK · AI/ML</text>
+  </g>
+
+  <!-- Name & Branding -->
+  <text x="32" y="85" fill="url(#titleGrad)" font-size="34" class="sans" font-weight="800" letter-spacing="-0.5">BHANU SHAMDASANI</text>
   
-  <text x="32" y="112" fill="#38BDF8" font-size="14" class="mono" font-weight="600" letter-spacing="1.5">AI BUILDER &amp; FORWARD DEPLOYED SYSTEMS ENGINEER</text>
+  <text x="32" y="111" fill="#2563EB" font-size="13.5" class="mono" font-weight="700" letter-spacing="1">AI BUILDER &amp; FORWARD DEPLOYED SYSTEMS ENGINEER</text>
 
-  <text x="32" y="134" fill="#94A3B8" font-size="13" class="sans">
-    Computer Engineering graduate (Honours in Data Science) from VESIT Mumbai, shipping production AI and client applications.
+  <text x="32" y="133" fill="#475569" font-size="13" class="sans">
+    Computer Engineering graduate (Honours in Data Science) · VESIT Mumbai · Delivering customer-facing AI via Plan–Build–Review.
   </text>
 
-  <!-- Divider -->
-  <line x1="32" y1="150" x2="818" y2="150" stroke="url(#lineGrad)" stroke-width="1"/>
+  <!-- Animated Divider Line -->
+  <line x1="32" y1="149" x2="818" y2="149" stroke="url(#glowDivider)" stroke-width="1.5" class="animated-shimmer"/>
 
-  <!-- Key Metrics Badges -->
-  <!-- Badge 1 -->
-  <g transform="translate(32, 166)">
-    <rect width="180" height="54" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-    <text x="14" y="23" fill="#94A3B8" font-size="10.5" class="mono">EDUCATION</text>
-    <text x="14" y="42" fill="#F8FAFC" font-size="13" class="sans" font-weight="700">8.62 CGPA <tspan fill="#64748B" font-size="11" font-weight="400">· VESIT Mumbai</tspan></text>
+  <!-- 4 Recruiter Metric Cards (Luminous White Card Aesthetic) -->
+  <!-- Metric 1 -->
+  <g transform="translate(32, 165)">
+    <rect width="182" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#64748B" font-size="10.5" class="mono" font-weight="600">EDUCATION</text>
+    <text x="14" y="46" fill="#0F172A" font-size="14" class="sans" font-weight="800">8.62 CGPA <tspan fill="#64748B" font-size="11" font-weight="500">· VESIT</tspan></text>
   </g>
 
-  <!-- Badge 2 -->
-  <g transform="translate(228, 166)">
-    <rect width="190" height="54" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-    <text x="14" y="23" fill="#94A3B8" font-size="10.5" class="mono">CLIENT DEPLOYMENT</text>
-    <text x="14" y="42" fill="#38BDF8" font-size="13" class="sans" font-weight="700">50+ Phones/Day <tspan fill="#64748B" font-size="11" font-weight="400">· Retail PWA</tspan></text>
+  <!-- Metric 2 -->
+  <g transform="translate(228, 165)">
+    <rect width="190" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#0284C7" font-size="10.5" class="mono" font-weight="600">LIVE PRODUCTION</text>
+    <text x="14" y="46" fill="#0284C7" font-size="14" class="sans" font-weight="800">50+ Phones/Day <tspan fill="#64748B" font-size="11" font-weight="500">· PWA</tspan></text>
   </g>
 
-  <!-- Badge 3 -->
-  <g transform="translate(434, 166)">
-    <rect width="185" height="54" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-    <text x="14" y="23" fill="#94A3B8" font-size="10.5" class="mono">COMPUTER VISION</text>
-    <text x="14" y="42" fill="#A78BFA" font-size="13" class="sans" font-weight="700">79.9% Acc <tspan fill="#64748B" font-size="11" font-weight="400">· Face-Swap Detection</tspan></text>
+  <!-- Metric 3 -->
+  <g transform="translate(432, 165)">
+    <rect width="186" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#7C3AED" font-size="10.5" class="mono" font-weight="600">DEEP LEARNING</text>
+    <text x="14" y="46" fill="#7C3AED" font-size="14" class="sans" font-weight="800">79.9% Acc <tspan fill="#64748B" font-size="11" font-weight="500">· Deepfake</tspan></text>
   </g>
 
-  <!-- Badge 4 -->
-  <g transform="translate(635, 166)">
-    <rect width="183" height="54" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1"/>
-    <text x="14" y="23" fill="#94A3B8" font-size="10.5" class="mono">INFRASTRUCTURE</text>
-    <text x="14" y="42" fill="#34D399" font-size="13" class="sans" font-weight="700">AWS + GCP <tspan fill="#64748B" font-size="11" font-weight="400">· Profiled Latency</tspan></text>
+  <!-- Metric 4 -->
+  <g transform="translate(632, 165)">
+    <rect width="186" height="60" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="14" y="24" fill="#059669" font-size="10.5" class="mono" font-weight="600">INFRASTRUCTURE</text>
+    <text x="14" y="46" fill="#059669" font-size="14" class="sans" font-weight="800">AWS + GCP <tspan fill="#64748B" font-size="11" font-weight="500">· Benchmarked</tspan></text>
   </g>
 
 </svg>

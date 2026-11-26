@@ -1,17 +1,27 @@
 <div align="center">
 
+<!-- Animated Luminous Header SVG -->
 <img src="./assets/header.svg" width="100%" alt="Bhanu Shamdasani - Header" />
 
 <br/><br/>
 
-<!-- Direct Quick Connect Buttons -->
-<a href="mailto:bhanushamdasani17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bhanushamdasani17%40gmail.com-0B0F17?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+<!-- Dynamic Typing Subtitle in Electric Blue -->
+<a href="https://github.com/bhanushamdasani">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=650&lines=AI+Builder+%26+Forward+Deployed+Engineer;Delivering+via+Plan+%E2%80%94+Build+%E2%80%94+Review+Loop;LLM+%2F+RAG+Systems+%C2%B7+Computer+Vision+%C2%B7+Audio+ML;B.E.+Honours+in+Data+Science+%C2%B7+VESIT+Mumbai+(8.62+CGPA)" alt="Typing SVG" />
+</a>
+
+<br/><br/>
+
+<!-- Quick Connect Pill Badges -->
+<a href="mailto:bhanushamdasani17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bhanushamdasani17%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 &nbsp;
-<a href="https://linkedin.com/in/bhanushamdasani"><img src="https://img.shields.io/badge/LINKEDIN-bhanushamdasani-0B0F17?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/bhanushamdasani"><img src="https://img.shields.io/badge/LINKEDIN-bhanushamdasani-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 &nbsp;
-<a href="https://github.com/bhanushamdasani"><img src="https://img.shields.io/badge/GITHUB-bhanushamdasani-0B0F17?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/bhanushamdasani"><img src="https://img.shields.io/badge/GITHUB-bhanushamdasani-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
 &nbsp;
-<a href="https://medium.com/@bhanushamdasani"><img src="https://img.shields.io/badge/MEDIUM-%40bhanushamdasani-0B0F17?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://medium.com/@bhanushamdasani"><img src="https://img.shields.io/badge/MEDIUM-%40bhanushamdasani-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
+&nbsp;
+<a href="https://maps.google.com"><img src="https://img.shields.io/badge/LOCATION-Nagpur%20%7C%20Mumbai%2C%20India-7C3AED?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/></a>
 
 </div>
 
@@ -21,9 +31,9 @@
 
 ### ◈ About Me
 
-I am a **Computer Engineering graduate (Honours in Data Science)** from VESIT Mumbai and an **AI Builder** focused on the intersection of machine learning systems, backend architecture, and customer-facing software.
+I am a **Computer Engineering graduate (Honours in Data Science)** from VESIT Mumbai and an **AI Builder** delivering client-facing applications across machine learning, backend architecture, and cloud infrastructure.
 
-I specialize in deconstructing ambiguous client requirements into scoped technical roadmaps, then accelerating delivery through **agentic workflows** (Claude Code, Google Antigravity). Whether it is building an offline-first inventory management system tracking IMEI histories for a live retail store, or cross-deploying ML inference pipelines across AWS and GCP to evaluate latency trade-offs — I care about software that performs reliably under real-world constraints.
+I specialize in deconstructing ambiguous client requirements into scoped technical roadmaps, then accelerating delivery through **agentic workflows** (Claude Code, Google Antigravity). Whether it is building an offline-first inventory management system tracking IMEI histories for a live retail store, or cross-deploying ML inference pipelines across AWS and GCP to evaluate latency trade-offs — I care about software that performs reliably under real-world operational constraints.
 
 * **Target Roles:** AI/ML Engineer · AI Builder · Forward Deployed Software Engineer (FDE).
 * **Location:** Nagpur / Mumbai, India (Open to On-Site, Hybrid & Remote).
@@ -34,11 +44,12 @@ I specialize in deconstructing ambiguous client requirements into scoped technic
 
 <div align="center">
 
-<img src="./assets/plan-build-review.svg" width="100%" alt="Plan Build Review Loop" />
+<!-- Animated Flow Conveyor Architecture Graphic -->
+<img src="./assets/plan-build-review.svg" width="100%" alt="Plan Build Review Animated Architecture" />
 
 </div>
 
-> Modern agentic tools are not an autocomplete shortcut; they are high-leverage execution engines when guided by deliberate architectural planning and verified through empirical evaluation.
+> *Modern agentic tools are not an autocomplete shortcut; they are high-leverage execution engines when guided by deliberate architectural planning and verified through empirical evaluation.*
 
 ---
 
