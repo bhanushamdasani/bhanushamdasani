@@ -1,14 +1,14 @@
 <div align="center">
 
-<!-- Luminous White Header SVG -->
-<img src="./assets/header.svg?v=4" width="100%" alt="Bhanu Shamdasani - Header" />
+<!-- Fluid Aurora Hero Banner -->
+<img src="./assets/header.svg?v=5" width="100%" alt="Bhanu Shamdasani - Header" />
 
 <!-- Dynamic Animated Typing Subtitle -->
 <a href="https://github.com/bhanushamdasani">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=2563EB&center=true&vCenter=true&width=750&lines=AI+Builder+%26+Forward+Deployed+Engineer;Delivering+via+Plan+%E2%80%94+Build+%E2%80%94+Review+Loop;LLM+%26+RAG+Systems+%C2%B7+Computer+Vision+%C2%B7+Audio+ML;VESIT+Mumbai+%C2%B7+Honours+in+Data+Science+(8.62+CGPA)" alt="Typing SVG" />
 </a>
 
-<!-- Unified Compact Quick-Connect Row -->
+<!-- Clean Quick-Connect Bar -->
 <p>
   <a href="mailto:bhanushamdasani17@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
   <a href="https://linkedin.com/in/bhanushamdasani"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
@@ -36,8 +36,8 @@ I specialize in deconstructing ambiguous client requirements into scoped technic
 
 <div align="center">
 
-<!-- Animated Conveyor Flow Vector Graphic -->
-<img src="./assets/plan-build-review.svg?v=4" width="100%" alt="Plan Build Review Animated Architecture" />
+<!-- Animated Flow Conveyor Architecture Graphic -->
+<img src="./assets/plan-build-review.svg?v=5" width="100%" alt="Plan Build Review Animated Architecture" />
 
 </div>
 
@@ -138,8 +138,8 @@ I specialize in deconstructing ambiguous client requirements into scoped technic
 
 <div align="center">
 
-<!-- Modern Top-Engineer Status Footer -->
-<img src="./assets/footer.svg?v=4" width="100%" alt="Footer Status" />
+<!-- Modern Status Footer -->
+<img src="./assets/footer.svg?v=5" width="100%" alt="Footer Status" />
 
 <br/><br/>
 

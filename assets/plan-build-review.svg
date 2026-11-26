@@ -1,151 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 305" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 295" width="100%" height="100%">
   <defs>
-    <!-- Background Card Gradient -->
-    <linearGradient id="pbrWhiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="60%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
+    <!-- Card Gradients -->
+    <linearGradient id="pCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F0F9FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
     </linearGradient>
 
-    <!-- Card 1 Gradient (Sky Blue) -->
-    <linearGradient id="c1White" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#F0F9FF"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
+    <linearGradient id="bCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EEF2FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
     </linearGradient>
 
-    <!-- Card 2 Gradient (Indigo) -->
-    <linearGradient id="c2White" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#EEF2FF"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
+    <linearGradient id="rCardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
     </linearGradient>
 
-    <!-- Card 3 Gradient (Emerald) -->
-    <linearGradient id="c3White" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ECFDF5"/>
-      <stop offset="100%" stop-color="#FFFFFF"/>
-    </linearGradient>
-
-    <!-- Drop Shadow Filter -->
-    <filter id="pbrShadow" x="-2%" y="-3%" width="104%" height="108%">
-      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.05"/>
+    <!-- Card Shadow -->
+    <filter id="softCardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.04"/>
     </filter>
 
     <style>
-      .mono { font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .sans-bold { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; font-weight: 800; }
+      .sans-med { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; font-weight: 600; }
+      .sans-reg { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif; font-weight: 400; }
+      .mono-code { font-family: 'SF Mono', 'Fira Code', 'Consolas', monospace; }
     </style>
   </defs>
 
-  <!-- Container Box -->
-  <rect x="2" y="2" width="846" height="301" rx="14" fill="url(#pbrWhiteBg)" stroke="#CBD5E1" stroke-width="1.2" filter="url(#pbrShadow)"/>
+  <!-- Clean Canvas -->
+  <rect width="850" height="295" rx="18" fill="#FFFFFF"/>
 
-  <!-- Top Title Header -->
-  <g transform="translate(30, 26)">
-    <text x="0" y="0" fill="#2563EB" font-size="11" class="mono" font-weight="700" letter-spacing="1.5">◈ THE OPERATING PROTOCOL</text>
-    <text x="215" y="0" fill="#0F172A" font-size="13" class="sans" font-weight="800">PLAN <tspan fill="#94A3B8">➔</tspan> BUILD <tspan fill="#94A3B8">➔</tspan> REVIEW</text>
-    <text x="520" y="0" fill="#64748B" font-size="11" class="mono">Agentic Speed × Production Rigor</text>
+  <!-- Subtle Ambient Glow -->
+  <circle cx="150" cy="80" r="120" fill="#38BDF8" opacity="0.06"/>
+  <circle cx="425" cy="80" r="120" fill="#818CF8" opacity="0.06"/>
+  <circle cx="700" cy="80" r="120" fill="#34D399" opacity="0.06"/>
+
+  <!-- Section Eyebrow & Title -->
+  <g transform="translate(35, 30)">
+    <text x="0" y="0" fill="#2563EB" font-size="11" class="mono-code" font-weight="700" letter-spacing="2">◈ THE OPERATING PROTOCOL</text>
+    <text x="210" y="0" fill="#0F172A" font-size="14" class="sans-bold">PLAN <tspan fill="#94A3B8">➔</tspan> BUILD <tspan fill="#94A3B8">➔</tspan> REVIEW</text>
+    <text x="540" y="0" fill="#64748B" font-size="11.5" class="mono-code">Structured Agentic Velocity</text>
   </g>
 
-  <line x1="30" y1="38" x2="820" y2="38" stroke="#E2E8F0" stroke-width="1"/>
-
-  <!-- ================= CARD 1: PLAN ================= -->
-  <g transform="translate(30, 52)">
-    <rect width="236" height="216" rx="10" fill="url(#c1White)" stroke="#BAE6FD" stroke-width="1.5"/>
+  <!-- ================= NODE 1: PLAN ================= -->
+  <g transform="translate(35, 52)" filter="url(#softCardShadow)">
+    <rect width="236" height="205" rx="14" fill="url(#pCardGrad)" stroke="#BAE6FD" stroke-width="1.2"/>
     
-    <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="96" height="22" rx="5" fill="#E0F2FE"/>
-    <circle cx="26" cy="25" r="3.5" fill="#0284C7"/>
-    <text x="34" y="29" fill="#0369A1" font-size="10" class="mono" font-weight="700">01 // PLAN</text>
+    <!-- Watermark Number -->
+    <text x="180" y="44" fill="#E0F2FE" font-size="44" class="sans-bold">01</text>
 
-    <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Scoping &amp; Architecture</text>
+    <!-- Header Badge -->
+    <rect x="14" y="14" width="76" height="22" rx="6" fill="#0284C7" fill-opacity="0.12"/>
+    <text x="24" y="29" fill="#0284C7" font-size="10" class="mono-code" font-weight="700">PLAN</text>
 
-    <!-- Bullet Points -->
-    <text x="14" y="82" fill="#0284C7" font-size="12" class="mono">▸</text>
-    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">Translate client needs into</text>
-    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">strict specs &amp; data contracts</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans-bold">Scoping &amp; Specs</text>
 
-    <text x="14" y="124" fill="#0284C7" font-size="12" class="mono">▸</text>
-    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Architect RAG chunking,</text>
-    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">vector index &amp; API schemas</text>
+    <!-- Bullets -->
+    <text x="14" y="82" fill="#0284C7" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="82" fill="#475569" font-size="11.5" class="sans-reg">Deconstruct client ambiguity</text>
+    <text x="26" y="97" fill="#0F172A" font-size="11.5" class="sans-med">into strict technical specs</text>
 
-    <text x="14" y="166" fill="#0284C7" font-size="12" class="mono">▸</text>
-    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Pre-map failure modes &amp; latency</text>
-    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">bottlenecks before execution</text>
+    <text x="14" y="122" fill="#0284C7" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="122" fill="#475569" font-size="11.5" class="sans-reg">Architect RAG chunking,</text>
+    <text x="26" y="137" fill="#0F172A" font-size="11.5" class="sans-med">vector index &amp; schemas</text>
+
+    <text x="14" y="162" fill="#0284C7" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="162" fill="#475569" font-size="11.5" class="sans-reg">Map failure modes &amp; latency</text>
+    <text x="26" y="177" fill="#0F172A" font-size="11.5" class="sans-med">bottlenecks before code</text>
   </g>
 
-  <!-- Animated Flow Connector 1 -> 2 -->
-  <g transform="translate(272, 154)">
-    <line x1="0" y1="0" x2="24" y2="0" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="6,4">
+  <!-- Animated Flow Beam 1 -> 2 -->
+  <g transform="translate(276, 150)">
+    <line x1="0" y1="0" x2="26" y2="0" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="6,4">
       <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/>
     </line>
-    <polygon points="24,-4 32,0 24,4" fill="#6366F1"/>
+    <polygon points="26,-4 34,0 26,4" fill="#6366F1"/>
   </g>
 
-  <!-- ================= CARD 2: BUILD ================= -->
-  <g transform="translate(306, 52)">
-    <rect width="236" height="216" rx="10" fill="url(#c2White)" stroke="#C7D2FE" stroke-width="1.5"/>
+  <!-- ================= NODE 2: BUILD ================= -->
+  <g transform="translate(307, 52)" filter="url(#softCardShadow)">
+    <rect width="236" height="205" rx="14" fill="url(#bCardGrad)" stroke="#C7D2FE" stroke-width="1.2"/>
     
-    <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="102" height="22" rx="5" fill="#EEF2FF"/>
-    <circle cx="26" cy="25" r="3.5" fill="#4F46E5"/>
-    <text x="34" y="29" fill="#4338CA" font-size="10" class="mono" font-weight="700">02 // BUILD</text>
+    <!-- Watermark Number -->
+    <text x="180" y="44" fill="#EDE9FE" font-size="44" class="sans-bold">02</text>
 
-    <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Agentic Execution</text>
+    <!-- Header Badge -->
+    <rect x="14" y="14" width="82" height="22" rx="6" fill="#4F46E5" fill-opacity="0.12"/>
+    <text x="24" y="29" fill="#4F46E5" font-size="10" class="mono-code" font-weight="700">BUILD</text>
 
-    <!-- Bullet Points -->
-    <text x="14" y="82" fill="#6366F1" font-size="12" class="mono">▸</text>
-    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">High-velocity dev with</text>
-    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">Claude Code &amp; Antigravity</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans-bold">Agentic Execution</text>
 
-    <text x="14" y="124" fill="#6366F1" font-size="12" class="mono">▸</text>
-    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Modular, typed codebases:</text>
-    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">FastAPI, React/PWA, PyTorch</text>
+    <!-- Bullets -->
+    <text x="14" y="82" fill="#6366F1" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="82" fill="#475569" font-size="11.5" class="sans-reg">High-velocity dev with</text>
+    <text x="26" y="97" fill="#0F172A" font-size="11.5" class="sans-med">Claude Code &amp; Antigravity</text>
 
-    <text x="14" y="166" fill="#6366F1" font-size="12" class="mono">▸</text>
-    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Turn scoped client concepts</text>
-    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">into working MVPs in days</text>
+    <text x="14" y="122" fill="#6366F1" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="122" fill="#475569" font-size="11.5" class="sans-reg">Modular, typed codebases:</text>
+    <text x="26" y="137" fill="#0F172A" font-size="11.5" class="sans-med">FastAPI, React/PWA, ML</text>
+
+    <text x="14" y="162" fill="#6366F1" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="162" fill="#475569" font-size="11.5" class="sans-reg">Turn customer concepts</text>
+    <text x="26" y="177" fill="#0F172A" font-size="11.5" class="sans-med">into live MVPs in days</text>
   </g>
 
-  <!-- Animated Flow Connector 2 -> 3 -->
-  <g transform="translate(548, 154)">
-    <line x1="0" y1="0" x2="24" y2="0" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="6,4">
+  <!-- Animated Flow Beam 2 -> 3 -->
+  <g transform="translate(548, 150)">
+    <line x1="0" y1="0" x2="26" y2="0" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="6,4">
       <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/>
     </line>
-    <polygon points="24,-4 32,0 24,4" fill="#10B981"/>
+    <polygon points="26,-4 34,0 26,4" fill="#10B981"/>
   </g>
 
-  <!-- ================= CARD 3: REVIEW ================= -->
-  <g transform="translate(582, 52)">
-    <rect width="236" height="216" rx="10" fill="url(#c3White)" stroke="#A7F3D0" stroke-width="1.5"/>
+  <!-- ================= NODE 3: REVIEW ================= -->
+  <g transform="translate(579, 52)" filter="url(#softCardShadow)">
+    <rect width="236" height="205" rx="14" fill="url(#rCardGrad)" stroke="#A7F3D0" stroke-width="1.2"/>
     
-    <!-- Step Badge with Pulsing Dot -->
-    <rect x="14" y="14" width="110" height="22" rx="5" fill="#ECFDF5"/>
-    <circle cx="26" cy="25" r="3.5" fill="#059669"/>
-    <text x="34" y="29" fill="#047857" font-size="10" class="mono" font-weight="700">03 // REVIEW</text>
+    <!-- Watermark Number -->
+    <text x="180" y="44" fill="#D1FAE5" font-size="44" class="sans-bold">03</text>
 
-    <!-- Card Title -->
-    <text x="14" y="58" fill="#0F172A" font-size="14.5" class="sans" font-weight="800">Empirical Validation</text>
+    <!-- Header Badge -->
+    <rect x="14" y="14" width="92" height="22" rx="6" fill="#059669" fill-opacity="0.12"/>
+    <text x="24" y="29" fill="#059669" font-size="10" class="mono-code" font-weight="700">REVIEW</text>
 
-    <!-- Bullet Points -->
-    <text x="14" y="82" fill="#10B981" font-size="12" class="mono">▸</text>
-    <text x="28" y="82" fill="#475569" font-size="11.5" class="sans">Rigorous model evaluation:</text>
-    <text x="28" y="98" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">Precision-Recall &amp; Saliency</text>
+    <text x="14" y="58" fill="#0F172A" font-size="15" class="sans-bold">Empirical Testing</text>
 
-    <text x="14" y="124" fill="#10B981" font-size="12" class="mono">▸</text>
-    <text x="28" y="124" fill="#475569" font-size="11.5" class="sans">Benchmark latency &amp; cold-starts</text>
-    <text x="28" y="140" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">across AWS (EC2) &amp; GCP (Run)</text>
+    <!-- Bullets -->
+    <text x="14" y="82" fill="#10B981" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="82" fill="#475569" font-size="11.5" class="sans-reg">Rigorous model evaluation:</text>
+    <text x="26" y="97" fill="#0F172A" font-size="11.5" class="sans-med">Precision-Recall &amp; Saliency</text>
 
-    <text x="14" y="166" fill="#10B981" font-size="12" class="mono">▸</text>
-    <text x="28" y="166" fill="#475569" font-size="11.5" class="sans">Close continuous feedback loop</text>
-    <text x="28" y="182" fill="#0F172A" font-size="11.5" class="sans" font-weight="700">with operators in production</text>
+    <text x="14" y="122" fill="#10B981" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="122" fill="#475569" font-size="11.5" class="sans-reg">Benchmark latency &amp; errors</text>
+    <text x="26" y="137" fill="#0F172A" font-size="11.5" class="sans-med">across AWS (EC2) &amp; GCP (Run)</text>
+
+    <text x="14" y="162" fill="#10B981" font-size="11" class="mono-code">▸</text>
+    <text x="26" y="162" fill="#475569" font-size="11.5" class="sans-reg">Close continuous loop</text>
+    <text x="26" y="177" fill="#0F172A" font-size="11.5" class="sans-med">with operators in production</text>
   </g>
 
-  <!-- Animated Feedback Loop Conveyor -->
-  <path d="M 700 278 C 700 296, 148 296, 148 278" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="8 6">
+  <!-- Bottom Animated Conveyor Loop -->
+  <path d="M 697 268 C 697 286, 153 286, 153 268" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-dasharray="8 6">
     <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1s" repeatCount="indefinite"/>
   </path>
-  <polygon points="144,277 148,270 152,277" fill="#2563EB"/>
-  <text x="425" y="294" fill="#2563EB" font-size="9" class="mono" font-weight="700" text-anchor="middle" letter-spacing="1">● CONTINUOUS PRODUCTION FEEDBACK LOOP ●</text>
+  <polygon points="149,267 153,260 157,267" fill="#2563EB"/>
+  <text x="425" y="284" fill="#2563EB" font-size="9" class="mono-code" font-weight="700" text-anchor="middle" letter-spacing="1">● CONTINUOUS PRODUCTION FEEDBACK LOOP ●</text>
 </svg>
